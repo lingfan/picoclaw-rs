@@ -67,7 +67,7 @@ colored = "2"
 pulldown-cmark = "0.10"
 
 # Cron
-cron = "0.12"
+cron = "0.15"
 
 # Telegram Bot
 teloxide = { version = "0.12", features = ["rustls"], default-features = false }
