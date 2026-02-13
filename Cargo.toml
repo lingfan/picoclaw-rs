@@ -70,7 +70,7 @@ pulldown-cmark = "0.10"
 cron = "0.12"
 
 # Telegram Bot
-teloxide = { version = "0.12", features = ["rustls"], default-features = false }
+teloxide = { version = "0.17", features = ["rustls"], default-features = false }
 
 # Environment variables
 dotenvy = "0.15"
