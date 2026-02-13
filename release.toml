@@ -1,0 +1,28 @@
+# Release profile optimizations
+# This file is used by cargo to configure release builds
+
+# Documentation: https://doc.rust-lang.org/cargo/reference/profiles.html
+
+# Profile settings are already in Cargo.toml, but this file can be used
+# for additional cargo-release configuration
+
+# For cargo-release tool
+# Install: cargo install cargo-release
+
+[workspace]
+# Workspace settings if needed
+
+# Release configuration
+pre-release-hook = ["cargo", "test"]
+pre-release-commit-message = "chore: release v{{version}}"
+post-release-commit-message = "chore: start next development iteration"
+tag-message = "Release v{{version}}"
+tag-prefix = "v"
+dev-version-ext = "dev"
+dev-version = true
+consolidate-commits = true
+consolidate-pushes = true
+push = true
+push-options = []
+publish = false  # Set to true if publishing to crates.io
+verify = true

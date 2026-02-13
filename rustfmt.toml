@@ -1,0 +1,52 @@
+# Rustfmt configuration
+# https://rust-lang.github.io/rustfmt/
+
+# Maximum line width
+max_width = 100
+
+# Number of spaces per tab
+tab_spaces = 4
+
+# Use spaces instead of tabs
+hard_tabs = false
+
+# Function arguments layout
+fn_params_layout = "Tall"
+
+# Import grouping and sorting
+imports_granularity = "Crate"
+group_imports = "StdExternalCrate"
+reorder_imports = true
+
+# Struct literal formatting
+struct_lit_single_line = true
+
+# Chain formatting
+chain_width = 60
+
+# Single line if-else expressions
+single_line_if_else_max_width = 50
+
+# Match arm formatting
+match_arm_leading_pipes = "Preserve"
+
+# Use field init shorthand
+use_field_init_shorthand = true
+
+# Use try! macro instead of ?
+use_try_shorthand = false
+
+# Format code in doc comments
+format_code_in_doc_comments = true
+
+# Wrap comments to fit within max_width
+wrap_comments = true
+
+# Comment width
+comment_width = 80
+
+# Normalize doc attributes
+normalize_doc_attributes = true
+
+# Edition
+edition = "2021"
