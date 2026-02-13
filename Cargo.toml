@@ -60,7 +60,7 @@ uuid = { version = "1", features = ["v4", "serde"] }
 regex = "1"
 
 # Terminal
-rustyline = "14"
+rustyline = "17"
 colored = "2"
 
 # Markdown parsing
